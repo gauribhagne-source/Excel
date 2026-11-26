@@ -37,6 +37,7 @@ The dataset contains **1,000 Flipkart sales transactions** covering the period f
 ---
 
 ## 📈 Dashboard Features
+![Flipkart Sales Dashboard](https://github.com/gauribhagne-source/Excel/blob/main/Flipkart%20Screenshot.PNG)
 
 ### KPI Cards
 
